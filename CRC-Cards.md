@@ -1,1 +1,5 @@
-s
+**Event**
+| Responsibilities | Collaborators |
+|------------------|----------------|
+| `` | - 
+
