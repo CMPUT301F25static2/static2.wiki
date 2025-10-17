@@ -1,5 +1,0 @@
-**Event**
-| Responsibilities | Collaborators |
-|------------------|----------------|
-| `` | - 
-
