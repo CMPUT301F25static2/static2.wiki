@@ -1,7 +1,8 @@
 # Organizer Pages
 
 ## Dashboard
-<img width="411" height="731" alt="Organizer-Dashboard" src="https://github.com/user-attachments/assets/51494df6-d38d-4455-b4d1-71996d93a63d" />
+<img width="411" height="731" alt="Organizer-Dashboard" src="https://github.com/user-attachments/assets/c857d75f-5942-4262-a820-4fd6fe610654" />
+
 
 
 
