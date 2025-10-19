@@ -6,9 +6,15 @@
 | Register new users for an event and record their registration date                                                                                           | WaitingList                   |
 | Communicate user registration data to the database for storage and retrieval                                                                                           | EventController Database                   |
 
-## WaitingList
+## WaitingListController
 
-Maintain a dynamic list of users waiting to join a full event
+| Responsibilities | Collaborators |
+|------------------|----------------|
+| Coordinate logic for adding or removing users from waiting lists | WaitingList |
+| Select users from the list when event spots become available | Database |
+| Ensure database consistency after updates or list changes | User |
+| Interface between waiting list data and user-facing components | — |
+
 
 
 ## Entrant
