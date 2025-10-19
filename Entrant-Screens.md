@@ -1,4 +1,4 @@
-Entrant screens and their functionality
+Interface/Entrant screens and their functionality
 
 My Activities Screen (Contains a list of user's activities both registered and in waiting list for)
 
