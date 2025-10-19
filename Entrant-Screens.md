@@ -7,5 +7,8 @@ My Activities Screen (Contains a list of user's activities both registered and i
 
 
 
-Available Activities (Contains all possible activities for the rec center   selected) 
+Available Activities (Contains all possible activities for the rec center  selected) 
+
+<img width="375" height="812" alt="image" src="https://github.com/user-attachments/assets/928fed2c-748c-4dda-9151-214376660a89" />
+
 
