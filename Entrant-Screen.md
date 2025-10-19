@@ -1,1 +1,0 @@
-Entrant screens and their functionality
