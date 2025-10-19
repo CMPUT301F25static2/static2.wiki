@@ -3,17 +3,17 @@
 | Responsibilities                                                                                           | Collaborators                   |
 |------------------------------------------------------------------------------------------------------------|---------------------------------|
 | Store and manage event details such as name, date, time , and location                                                                                           |        EventController, Database            |
-| Register new users for an event and record their registration date                                                                                           | WaitingList                   |
-| Communicate user registration data to the database for storage and retrieval                                                                                           | EventController Database                   |
+| Register new entrants for an event and record their registration date                                                                                           | WaitingList                   |
+| Communicate entrants registration data to the database for storage and retrieval                                                                                           | EventController Database                   |
 
-## WaitingListController
+## WaitingList
 
 | Responsibilities | Collaborators |
 |------------------|----------------|
-| Coordinate logic for adding or removing users from waiting lists | WaitingList |
-| Select users from the list when event spots become available | Database |
-| Ensure database consistency after updates or list changes | User |
-| Interface between waiting list data and user-facing components | — |
+| Holds list of interested entrants for an event | Event, Entrant |
+| Tracks cancelled entrants | Database |
+| Sends logs to database | Database |
+| Notify entrants on status | Entrant, Database |
 
 
 
@@ -21,7 +21,7 @@
 
 | Responsibilities                                                                                           | Collaborators                   |
 |------------------------------------------------------------------------------------------------------------|---------------------------------|
-| Store personal and identification data for each user                                                                                           |        AuthSession, Database            |
+| Store personal and identification data for each entrants                                                                                           |        AuthSession, Database            |
 | Manage Personal preferences                                                                                           | Notification, Event                   |
 | Update profile information                                                                                           | ProfileView, Database                  |
 
@@ -30,7 +30,7 @@
 
 | Responsibilities                                                                                           | Collaborators                   |
 |------------------------------------------------------------------------------------------------------------|---------------------------------|
-| Handle user authentication and maintain secure session information                                                                                           |        Database            |
+| Handle entrant authentication and maintain secure session information                                                                                           |        Database            |
 | Validate login credentials and verify entrant identity                                                                                           | Database                   |
 | Manage sign-in, sign-out, and session expiration processes                                                                                          | Database                  |
 
@@ -39,10 +39,10 @@
 
 | Responsibilities | Collaborators |
 |------------------|----------------|
-| Coordinate logic for adding or removing users from waiting lists | WaitingList, Database |
-| Select users from the list when event spots become available | WaitingList, Database |
-| Ensure database consistency after updates or list changes | User, Database |
-| Interface between waiting list data and user-facing components | WaitingList, User |
+| Coordinate logic for adding or removing Entrants from waiting lists | WaitingList, Database |
+| Select Entrants from the list when event spots become available | WaitingList, Database |
+| Ensure database consistency after updates or list changes | Entrant, Database |
+| Interface between waiting list data and Entrant-facing components | WaitingList, Entrant |
 
 ---
 
@@ -61,10 +61,10 @@
 
 | Responsibilities | Collaborators |
 |------------------|----------------|
-| Display all active and upcoming events to users | Database |
-| Allow users to search, sort, and filter events | Database |
+| Display all active and upcoming events to Entrants | Database |
+| Allow Entrants to search, sort, and filter events | Database |
 | Retrieve and format event data for display | EventController, Database |
-| Handle user interactions for event viewing | User |
+| Handle Entrant interactions for event viewing | Entrant |
 
 ---
 
@@ -96,7 +96,7 @@
 |------------------|----------------|
 | Inform entrants about waiting list or lottery status | WaitingListController, WaitingList |
 | Provide updates related to event registration or cancellations | Event, WaitingList |
-| Deliver timely notifications to users | NotificationManager |
+| Deliver timely notifications to Entrants | NotificationManager |
 | Manage message formatting and delivery | Database, NotificationManager |
 
 ---
@@ -108,7 +108,7 @@
 | Generate and send notifications to entrants | Entrant, Notification |
 | Update notification status (read/unread) | Notification, Database |
 | Retrieve and track notifications for display or auditing | NotificationView, Database |
-| Manage lottery results and inform users | Entrant, Notification |
+| Manage lottery results and inform Entrants | Entrant, Notification |
 
 ---
 
@@ -117,8 +117,8 @@
 | Responsibilities | Collaborators |
 |------------------|----------------|
 | Display notification messages and lottery results | NotificationManager, Entrant |
-| Provide user-friendly layout for notifications | NotificationManager |
-| Allow users to view current and past notifications | NotificationManager |
+| Provide Entrant-friendly layout for notifications | NotificationManager |
+| Allow Entrants to view current and past notifications | NotificationManager |
 | Refresh display upon updates | NotificationManager |
 
 ---
