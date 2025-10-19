@@ -1,230 +1,175 @@
-Event
+## Event
 
-Responsibilities:
+| Responsibilities                                                                                           | Collaborators                   |
+|------------------------------------------------------------------------------------------------------------|---------------------------------|
+| Store and manage event details such as name, date, time , and location                                                                                           |        EventController, Database            |
+| Register new users for an event and record their registration date                                                                                           | WaitingList                   |
+| Communicate user registration data to the database for storage and retrieval                                                                                           | EventController Database                   |
 
-Store and manage event details such as name, date, time, and location.
+## WaitingList
 
-Register new users for an event and record their registration date.
+Maintain a dynamic list of users waiting to join a full event
 
-Enforce event restrictions such as capacity limits or eligibility rules.
 
-Communicate user registration data to the database for storage and retrieval.
+## Entrant
 
-Collaborators:
-Organizer, User, Database, Waiting List
+| Responsibilities                                                                                           | Collaborators                   |
+|------------------------------------------------------------------------------------------------------------|---------------------------------|
+| Store personal and identification data for each user                                                                                           |        AuthSession, Database            |
+| Manage Personal preferences                                                                                           | Notification, Event                   |
+| Update profile information                                                                                           | ProfileView, Database                  |
 
-Waiting List
 
-Responsibilities:
+## AuthSession
 
-Maintain a dynamic list of users waiting to join a full event.
+| Responsibilities                                                                                           | Collaborators                   |
+|------------------------------------------------------------------------------------------------------------|---------------------------------|
+| Handle user authentication and maintain secure session information                                                                                           |        Database            |
+| Validate login credentials and verify entrant identity                                                                                           | Database                   |
+| Manage sign-in, sign-out, and session expiration processes                                                                                          | Database                  |
 
-Update the participant list automatically when a registered entrant cancels.
 
-Track user positions in the queue and handle movement as spots open.
+## WaitingListController
 
-Send relevant updates and logs to the database for consistency.
+| Responsibilities | Collaborators |
+|------------------|----------------|
+| Coordinate logic for adding or removing users from waiting lists | WaitingList, Database |
+| Select users from the list when event spots become available | WaitingList, Database |
+| Ensure database consistency after updates or list changes | User, Database |
+| Interface between waiting list data and user-facing components | WaitingList, User |
 
-Collaborators:
-Users, Database
+---
 
-Entrant
+## EventController
 
-Responsibilities:
+| Responsibilities | Collaborators |
+|------------------|----------------|
+| Create, modify, and delete event records | Event, Organizer, Database |
+| Manage organizer requests to edit or update event details | Organizer, Event |
+| Handle data validation for event creation | Event |
+| Communicate updates between database and event-related views | Database, EventListView |
 
-Store personal and identification data for each user.
+---
 
-Manage personal preferences, such as notification settings or event interests.
+## EventListView
 
-Participate in events, lotteries, or waiting lists through system interfaces.
+| Responsibilities | Collaborators |
+|------------------|----------------|
+| Display all active and upcoming events to users | Database |
+| Allow users to search, sort, and filter events | Database |
+| Retrieve and format event data for display | EventController, Database |
+| Handle user interactions for event viewing | User |
 
-Interact with authentication, notifications, and event systems.
+---
 
-Collaborators:
-Notification, Event, AuthSession
+## ProfileView
 
-AuthSession
+| Responsibilities | Collaborators |
+|------------------|----------------|
+| Display entrant profile details (name, email, participation history) | ProfileController, Entrant |
+| Provide interface for reviewing and verifying stored information | ProfileController, Entrant |
+| Show updated information from the controller | ProfileController, Database |
+| Support profile editing or deletion requests | ProfileController |
 
-Responsibilities:
+---
 
-Handle user authentication and maintain secure session information.
+## ProfileController
 
-Validate login credentials and verify entrant identity.
+| Responsibilities | Collaborators |
+|------------------|----------------|
+| Update entrant profile information upon request | Database, ProfileView, Entrant |
+| Manage profile deletion or deactivation | Database, ProfileView |
+| Synchronize profile data between view and database | Database, Entrant |
+| Validate profile input and handle exceptions | Database |
 
-Manage sign-in, sign-out, and session expiration processes.
+---
 
-Collaborators:
-Database
+## Notification
 
-WaitingListController
+| Responsibilities | Collaborators |
+|------------------|----------------|
+| Inform entrants about waiting list or lottery status | WaitingListController, WaitingList |
+| Provide updates related to event registration or cancellations | Event, WaitingList |
+| Deliver timely notifications to users | NotificationManager |
+| Manage message formatting and delivery | Database, NotificationManager |
 
-Responsibilities:
+---
 
-Coordinate logic for adding or removing users from waiting lists.
+## NotificationManager
 
-Select users from the list when event spots become available.
+| Responsibilities | Collaborators |
+|------------------|----------------|
+| Generate and send notifications to entrants | Entrant, Notification |
+| Update notification status (read/unread) | Notification, Database |
+| Retrieve and track notifications for display or auditing | NotificationView, Database |
+| Manage lottery results and inform users | Entrant, Notification |
 
-Ensure database consistency after user updates or changes in list order.
+---
 
-Interface between the waiting list data and user-facing components.
+## NotificationView
 
-Collaborators:
-Waiting List, Database, User
+| Responsibilities | Collaborators |
+|------------------|----------------|
+| Display notification messages and lottery results | NotificationManager, Entrant |
+| Provide user-friendly layout for notifications | NotificationManager |
+| Allow users to view current and past notifications | NotificationManager |
+| Refresh display upon updates | NotificationManager |
 
-EventController
+---
 
-Responsibilities:
+## QRCodeScanner
 
-Create, modify, and delete event records.
+| Responsibilities | Collaborators |
+|------------------|----------------|
+| Scan QR codes for event identification or check-in | EventView, Database |
+| Retrieve event or entrant data from scanned code | Database, Entrant |
+| Capture device information for verification | Device, Database |
+| Communicate scan results to event controller | EventController, EventView |
 
-Manage organizer requests to edit or update event details.
+---
 
-Handle data validation and interaction with the event database.
+## QRCodeGenerator
 
-Collaborators:
-Organizer
+| Responsibilities | Collaborators |
+|------------------|----------------|
+| Generate unique QR codes for events | Event, Organizer |
+| Encode event-specific data securely | Event |
+| Provide QR codes for event access and check-in | EventController, Organizer |
+| Manage code generation and distribution | EventController |
 
-EventListView
+---
 
-Responsibilities:
+## Organizers
 
-Display all active and upcoming events to users.
+| Responsibilities | Collaborators |
+|------------------|----------------|
+| Create and manage events (details, capacity, schedule) | EventController, Database |
+| Oversee waiting lists to ensure fair and efficient admission | WaitingList, WaitingListController |
+| Send notifications or updates to participants | NotificationManager, Entrant |
+| Coordinate with event and notification managers to ensure smooth operations | EventManager, NotificationManager |
 
-Allow users to search, sort, and filter events based on preferences.
+---
 
-Retrieve event data from the database and present it visually.
+## DatabaseManager
 
-Collaborators:
-Database
+| Responsibilities | Collaborators |
+|------------------|----------------|
+| Handle all database read, write, and update operations | Firebase |
+| Manage data consistency and synchronization across system modules | EventController, ProfileController |
+| Provide secure access for other controllers | AuthSession, Admin |
+| Handle errors and data recovery for database operations | Firebase, Admin |
 
-ProfileView
+---
 
-Responsibilities:
+## Admin
 
-Display entrant profile details, such as name, email, and participation history.
+| Responsibilities | Collaborators |
+|------------------|----------------|
+| Manage and monitor system-wide operations | Database, ProfileController |
+| Delete outdated or inappropriate profiles and events | ProfileView, EventController |
+| Oversee database integrity and enforce system policies | DatabaseManager, Database |
+| Support controllers in maintaining data consistency | ProfileController, EventController |
 
-Provide an interface for users to review or verify their stored information.
 
-Collaborators:
-ProfileController, Entrant
 
-ProfileController
 
-Responsibilities:
-
-Update entrant profile information upon user request.
-
-Manage profile deletion or deactivation.
-
-Synchronize profile data between the view and the database.
-
-Collaborators:
-Database, ProfileView, Entrant
-
-Notification
-
-Responsibilities:
-
-Inform entrants about their waiting list or lottery status.
-
-Provide timely updates related to event registration or cancellations.
-
-Serve as a communication link between backend processes and users.
-
-Collaborators:
-WaitingListController, Waiting List
-
-NotificationManager
-
-Responsibilities:
-
-Generate, send, and manage notifications to entrants.
-
-Update notification status (e.g., read/unread).
-
-Retrieve and track all notifications for auditing or display.
-
-Manage lottery results and inform users of outcomes.
-
-Collaborators:
-Entrant, Notification
-
-NotificationView
-
-Responsibilities:
-
-Display notification messages and lottery results to the entrant.
-
-Allow users to view current and past notifications in a user-friendly layout.
-
-Collaborators:
-NotificationManager
-
-QRCodeScanner
-
-Responsibilities:
-
-Scan QR codes associated with events for identification or check-in.
-
-Retrieve relevant event or entrant data based on the scanned code.
-
-Capture device information to ensure secure and verifiable usage.
-
-Collaborators:
-EventView, Device, Entrant, Database
-
-QRCodeGenerator
-
-Responsibilities:
-
-Generate unique QR codes for events to assist with registration or check-in.
-
-Encode event-specific data securely in the generated QR codes.
-
-Provide QR codes to organizers and users for event access.
-
-Collaborators:
-Event, Organizer
-
-Organizers
-
-Responsibilities:
-
-Create and manage events, including details, capacity, and schedule.
-
-Oversee the waiting list to ensure fair and efficient admission.
-
-Send notifications or updates to participants.
-
-Coordinate with event and notification managers to ensure smooth operation.
-
-Collaborators:
-Database, Entrants, EventManager, NotificationManager
-
-DatabaseManager
-
-Responsibilities:
-
-Handle all database read, write, and update operations.
-
-Manage data consistency and synchronization across system modules.
-
-Interface with Firebase or similar backend systems for data storage.
-
-Collaborators:
-Firebase
-
-Admin
-
-Responsibilities:
-
-Manage and monitor system-wide operations.
-
-Delete inappropriate or outdated profiles and events.
-
-Oversee database integrity and ensure compliance with system policies.
-
-Support controllers in maintaining data consistency.
-
-Collaborators:
-Entrant, Database, ProfileView, ProfileController, EventController
