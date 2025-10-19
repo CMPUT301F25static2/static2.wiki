@@ -1,5 +1,5 @@
 # StoryBoard sequence
-<img width="503" height="700" alt="image" src="https://github.com/user-attachments/assets/454337ec-5c12-4357-b7ec-89d506a5ce0f" />
+<img width="503" height="700" alt="image" src="https://github.com/user-attachments/assets/9e1759cc-f537-4764-99f0-5133b79c8f1c" />
 
 ***
 # Interface
