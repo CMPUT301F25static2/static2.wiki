@@ -176,6 +176,16 @@
 | Oversee database integrity and enforce system policies | DatabaseManager, Database |
 | Support controllers in maintaining data consistency | ProfileController, EventController |
 
+## Device
+
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Identify and provide the device ID | AuthSession, Entrant |
+| Store and retrieve device information securely | Database |
+| Verify device identity for user authentication | AuthSession, Entrant |
+| Communicate device details to other system modules as needed | Database, AuthSession |
+
+
 
 
 
