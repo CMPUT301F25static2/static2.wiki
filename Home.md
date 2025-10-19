@@ -6,6 +6,9 @@
 
 
 # User Interface Mockups and Storyboard Sequences
+* [Admin Interface Mockups](https://github.com/CMPUT301F25static2/static2/wiki/Admin-Screens)
+* [Entrant Interface Mockups](https://github.com/CMPUT301F25static2/static2/wiki/Entrant-Screens)
+* [Organizer Interface Mockups](https://github.com/CMPUT301F25static2/static2/wiki/Organizer-Screens)
 
 
 # CRC Cards
