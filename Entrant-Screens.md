@@ -13,9 +13,13 @@ Available Activities (Contains all possible activities for the rec center  selec
 
 
 Event Details Screens (Contains the event information, there is different buttons based on the user's status as either registered, in the waitlist, or not in the waitlist)
+Event Details with the option to register for the waitlist
+<img width="750" height="1624" alt="image" src="https://github.com/user-attachments/assets/4e7cb584-3504-4744-a3de-7390d233558d" />   
 
-<img width="750" height="1624" alt="image" src="https://github.com/user-attachments/assets/4e7cb584-3504-4744-a3de-7390d233558d" />     
+Event Details with the option to withdraw   
 <img width="750" height="1624" alt="image" src="https://github.com/user-attachments/assets/380863b0-c446-4f28-98d4-d8639788821b" />
+
+Event Details with option to leave registered event
 <img width="750" height="1624" alt="image" src="https://github.com/user-attachments/assets/f1951711-009d-49c4-90b7-0e84c67d6b10" />
 
 
