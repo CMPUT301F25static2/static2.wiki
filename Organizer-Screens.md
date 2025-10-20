@@ -1,23 +1,37 @@
 
 # StoryBoard sequence
-<img width="284" height="1341" alt="Organizer-storyboard sequences drawio" src="https://github.com/user-attachments/assets/aea0c209-130c-4e5b-a7fb-1ee99d631174" />
+<img width="1211" height="620" alt="Organzier drawio" src="https://github.com/user-attachments/assets/933bd37a-fefe-47bc-a85c-7a84804f8d60" />
+
 
 
 ***
 
 # Interface
 ## Dashboard
-<img width="411" height="731" alt="Organizer-Dashboard" src="https://github.com/user-attachments/assets/1ae8f193-79b3-4cce-bd64-5e49cd9759bc" />
+<img width="411" height="731" alt="Organizer-Dashboard" src="https://github.com/user-attachments/assets/1ae8f193-79b3-4cce-bd64-5e49cd9759bc" />  
+
+This is the main home screen. It shows a summary of all your events, lets you see their status (Open/Full), and provides quick action buttons to Draw a lottery, Export data, or view detailed Data for each event.
+
 
 ## Event Creation Form
-<img width="411" height="731" alt="Organizer-Create Event" src="https://github.com/user-attachments/assets/6ba7f31b-bb0c-473c-8d1e-e185d2fb0c04" />
-<img width="411" height="731" alt="Organizer-Event setting" src="https://github.com/user-attachments/assets/e0cb8ced-521f-4e66-bbbf-b887711fe9db" />
+<img width="411" height="731" alt="Organizer-Create Event" src="https://github.com/user-attachments/assets/6ba7f31b-bb0c-473c-8d1e-e185d2fb0c04" />  
+ 
+This is a form to create a new event. You fill in details like the event title, location, date, time, capacity limit, and description before confirming to publish it.
+
+## Event Setting
+<img width="411" height="731" alt="Organizer-Event setting" src="https://github.com/user-attachments/assets/e0cb8ced-521f-4e66-bbbf-b887711fe9db" />    
+
+This screen allows you to edit the details of an existing event, such as its title, description, time, location, and to upload or change the event poster image.
 
 
 ## Waiting List
-<img width="411" height="731" alt="Organizer-Waiting List" src="https://github.com/user-attachments/assets/d9040dd7-b268-4669-99f2-7f8ecddbf77f" />
+<img width="411" height="731" alt="Organizer-Waiting List" src="https://github.com/user-attachments/assets/d9040dd7-b268-4669-99f2-7f8ecddbf77f" />    
+
+This screen lets you manage the people who have signed up for an event. You can see all applicants, filter them by their status (Accepted or Pending), and manually remove people from the list if needed.
 
 ## Lottery
-<img width="411" height="731" alt="Organzier-Draw Lottery" src="https://github.com/user-attachments/assets/f5a5b141-1058-4e17-8927-46fb2d504218" />
+<img width="411" height="731" alt="Organzier-Draw Lottery" src="https://github.com/user-attachments/assets/f5a5b141-1058-4e17-8927-46fb2d504218" />  
+
+This is the screen where you run the lottery. You specify how many people to randomly select from the waiting list, confirm the action, and the system will choose the winners and notify them.
 
 
