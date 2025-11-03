@@ -41,17 +41,17 @@
 
 | ID | User Story | Story Points | Risk Level | Half-way Release |
 | :--- | :--- | :--- | :--- | :--- |
-| **US 02.01.01** | As an organizer I want to create a new event and generate a unique promotional QR code that links to the event description and event poster in the app | 8 | High | ✅ |
+| **US 02.01.01** | As an organizer I want to create a new event and generate a unique promotional QR code that links to the event description and event poster in the app | 8 | High | ❌ |
 | **US 02.01.04** | As an organizer, I want to set a registration period | 3 | Low | ✅ |
 | **US 02.02.01** | As an organizer I want to view the list of entrants who joined my event waiting list | 5 | Medium | ✅ |
 | **US 02.02.02** | As an organizer I want to see on a map where entrants joined my event waiting list from | 13 | High | ❌ |
 | **US 02.02.03** | As an organizer I want to enable or disable the geolocation requirement for my event | 5 | Medium | ❌ |
 | **US 02.03.01** | As an organizer I want to OPTIONALLY limit the number of entrants who can join my waiting list | 3 | Low | ✅ |
-| **US 02.04.01** | As an organizer I want to upload an event poster to the event details page to provide visual information to entrants | 5 | Medium | ✅ |
+| **US 02.04.01** | As an organizer I want to upload an event poster to the event details page to provide visual information to entrants | 5 | Medium | ❌ |
 | **US 02.04.02** | As an organizer I want to update an event poster to provide visual information to entrants | 3 | Low | ❌ |
 | **US 02.05.01** | As an organizer I want to send a notification to chosen entrants to sign up for events (notification that they "won" the lottery) | 5 | Medium | ✅ |
 | **US 02.05.02** | As an organizer I want to set the system to sample a specified number of attendees to register for the event | 8 | High | ✅ |
-| **US 02.05.03** | As an organizer I want to be able to draw a replacement applicant from the pooling system when a previously selected applicant cancels or rejects the invitation | 5 | Medium | ✅ |
+| **US 02.05.03** | As an organizer I want to be able to draw a replacement applicant from the pooling system when a previously selected applicant cancels or rejects the invitation | 5 | Medium | ❌ |
 | **US 02.06.01** | As an organizer I want to view a list of all chosen entrants who are invited to apply | 3 | Low | ✅ |
 | **US 02.06.02** | As an organizer I want to see a list of all the cancelled entrants | 3 | Low | ✅ |
 | **US 02.06.03** | As an organizer I want to see a final list of entrants who enrolled for the event | 3 | Low | ✅ |
