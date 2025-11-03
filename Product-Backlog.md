@@ -18,7 +18,7 @@
 | ID | User Story | Story Points | Risk Level | Half-way Release |
 | :--- | :--- | :--- | :--- | :--- |
 | **US 01.01.01** | As an entrant, I want to join the waiting list for a specific event | 3 | Low | ✅ |
-| **US 01.01.02** | As an entrant, I want to leave the waiting list for a specific event | 2 | Low | ❌ |
+| **US 01.01.02** | As an entrant, I want to leave the waiting list for a specific event | 2 | Low | ✅ |
 | **US 01.01.03** | As an entrant, I want to be able to see a list of events that I can join the waiting list for | 5 | Low | ✅ |
 | **US 01.01.04** | As an entrant, I want to filter events based on my interests and availability | 8 | Medium | ❌ |
 | **US 01.02.01** | As an entrant, I want to provide my personal information such as name, email and optional phone number in the app | 3 | Low | ✅ |
