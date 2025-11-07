@@ -1,6 +1,6 @@
 
 # StoryBoard sequence
-<img width="1000" alt="Organzier drawio" src="https://github.com/user-attachments/assets/933bd37a-fefe-47bc-a85c-7a84804f8d60" />
+<img width="800" alt="Organzier drawio" src="https://github.com/user-attachments/assets/933bd37a-fefe-47bc-a85c-7a84804f8d60" />
 
 
 
