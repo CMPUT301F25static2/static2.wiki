@@ -1,6 +1,9 @@
 # StoryBoard sequence
 <img width="1007" height="1478" alt="image" src="https://github.com/user-attachments/assets/8cadb164-3c33-49d2-9165-353be4fb9f65" />
 
+### Entrant screens and their functionality
+![Entrant](https://github.com/user-attachments/assets/63b64e8b-7d25-421c-847a-b70b0359b799)
+
 
 ***
 # Interface
