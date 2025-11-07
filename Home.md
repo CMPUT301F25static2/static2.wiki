@@ -13,3 +13,6 @@
 
 # CRC Cards
 [CRC Cards](https://github.com/CMPUT301F25static2/static2/wiki/CRC-Cards)
+
+# Sample QR Code for Testing
+<img width="354" height="767" alt="image" src="https://github.com/user-attachments/assets/ff97ec18-354c-4bf2-85a8-b68578e280b7" />
