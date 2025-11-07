@@ -87,3 +87,32 @@ Instead of taking ownership of the branch, do branches related to feature develo
 Branches should be minimal
 Prevents merge conflicts
 Naming app and adding icon that displays when it opens
+
+
+## Meeting Minutes November 5
+Attendance: 5/6 
+Present: Lumbani Zimba
+Yuheng Li
+Ryan Zhou
+Brandon Hsu
+Patrick Bangit
+Absent: [Mykyta Kuznietsov](mailto:mkuzniet@ualberta.ca)
+
+
+Map out connections from users to the database.
+35% implementation
+35% testing (black box testing for user stories) (entrant being added to the waitlist should be tested)
+20% UML
+10% changes from project part 2 
+
+
+21 User stories
+Focus on testing 
+Make testing cascading flow
+Details what the user story what its like implementing
+
+Project part 4
+Finish all the user stories
+Whitebox and blackbox testing
+Demonstration
+Can make video
