@@ -4,4 +4,4 @@
 
 ### Mock up of screens seen by administrators, and their functionalities
 
-![Admin mockup](https://github.com/user-attachments/assets/a102136f-53ae-4cc3-9037-b86d67b17c2b)
+![Admin mockup (6)](https://github.com/user-attachments/assets/343c1dff-24b5-4420-a444-7c55a88ad039)
