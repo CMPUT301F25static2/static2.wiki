@@ -96,7 +96,9 @@ Yuheng Li
 Ryan Zhou
 Brandon Hsu
 Patrick Bangit
-Absent: [Mykyta Kuznietsov](mailto:mkuzniet@ualberta.ca)
+
+Absent:
+Mykyta Kuznietsov
 
 
 Map out connections from users to the database.
