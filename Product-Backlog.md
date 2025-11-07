@@ -12,16 +12,16 @@
 | **US 01.02.02** | As an entrant I want to update information such as name, email and contact information on my profile | 3 | Low | ✅ | Update profile | Add profile editing functionality |
 | **US 01.02.03** | As an entrant, I want to have a history of events I have registered for, whether I was selected or not | 5 | Medium | ✅ | Event history | Retrieve past events from database and display in chronological order |
 | **US 01.02.04** | As an entrant, I want to delete my profile if I no longer wish to use the app | 2 | Low | ❌ | Delete profile | Add profile deletion functionality |
-| **US 01.04.01** | As an entrant I want to receive notification when I am chosen to participate from the waiting list (when I "win" the lottery) | 5 | Medium | ✅ | Win notification | Send push and in-app notification when the system selects entrant |
-| **US 01.04.02** | As an entrant I want to receive notification of when I am not chosen on the app (when I "lose" the lottery) | 3 | Low | ✅ | Lose notification | Send push and in-app notification when the system does not select entrant  |
+| **US 01.04.01** | As an entrant I want to receive notification when I am chosen to participate from the waiting list (when I "win" the lottery) | 5 | Medium | ❌ | Win notification | Send push and in-app notification when the system selects entrant |
+| **US 01.04.02** | As an entrant I want to receive notification of when I am not chosen on the app (when I "lose" the lottery) | 3 | Low | ❌ | Lose notification | Send push and in-app notification when the system does not select entrant  |
 | **US 01.04.03** | As an entrant I want to opt out of receiving notifications from organizers and admins | 3 | Low | ❌ | Notification opt-out | Add toggle in profile settings to unsubscribe from notifications |
 | **US 01.05.01** | As an entrant I want to have another chance to be chosen from the waiting list if a selected user declines an invitation to sign up | 5 | Medium | ❌ | Replacement chance | Implement logic to draw replacement entrants|
 | **US 01.05.02** | As an entrant I want to be able to accept the invitation to register/sign up when chosen to participate in an event | 3 | Low | ❌ | Accept invitation | Provide accept button and update registration status in database |
-| **US 01.05.03** | As an entrant I want to be able to decline an invitation when chosen to participate in an event | 2 | Low | ✅ | Decline invitation | Add decline button and free up slot for another entrant |
+| **US 01.05.03** | As an entrant I want to be able to decline an invitation when chosen to participate in an event | 2 | Low | ❌ | Decline invitation | Add decline button and free up slot for another entrant |
 | **US 01.05.04** | As an entrant, I want to know how many total entrants are on the waiting list for an event | 2 | Low | ✅ | View waiting list count | Show waiting list count retrieved from backend on event page |
-| **US 01.05.05** | As an entrant, I want to be informed about the criteria or guidelines for the lottery selection process | 2 | Low | ✅ | Lottery guidelines | Display static or dynamic guidelines on event details page |
+| **US 01.05.05** | As an entrant, I want to be informed about the criteria or guidelines for the lottery selection process | 2 | Low | ❌ | Lottery guidelines | Display static or dynamic guidelines on event details page |
 | **US 01.06.01** | As an entrant I want to view event details within the app by scanning the promotional QR code | 8 | High | ✅ | QR code event view | Integrate QR code scanner to fetch event details |
-| **US 01.06.02** | As an entrant I want to be able to sign up for an event from the event details | 3 | Low | ❌ | Sign up from details | Add sign-up button and update database registration |
+| **US 01.06.02** | As an entrant I want to be able to sign up for an event from the event details | 3 | Low | ✅ | Sign up from details | Add sign-up button and update database registration |
 | **US 01.07.01** | As an entrant, I want to be identified by my device, so that I don't have to use a username and password | 5 | Medium | ✅ | Device-based login | Implement device ID authentication and session management |
 
 ---
