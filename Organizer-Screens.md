@@ -5,6 +5,10 @@
 
 
 ***
+# workflow
+<img width="2592" height="2682" alt="CMPUT301-UI drawio" src="https://github.com/user-attachments/assets/0b145b22-dcb7-4985-b757-42c193b40812" />
+
+
 
 # Interface
 ## Dashboard
