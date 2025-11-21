@@ -118,3 +118,73 @@ Finish all the user stories
 Whitebox and blackbox testing
 Demonstration
 Can make video
+
+
+# Meeting Minutes November 19
+Present:
+Ryan
+Lumbani
+Patrick
+
+Absent:
+Yuheng
+Brandon
+Mykyta
+
+40/40
+Code implementation:
+
+Areas that are good:
+User stories completed (around 21)
+
+Areas that need improvement:
+Testing
+
+When an event passes the deadline, registration doesnt show closed
+
+Event created in the past shows registration closed
+
+
+Notification for drawing entrant etc
+
+Event displayed on tab need to show location, registration period, when the event happens
+
+Events that have ended can still sign up
+
+
+Organizers can log in as an entrant (field specifying that youre an organizer etc)
+
+Admin maybe should have a code to prevent random people signing up as an admin
+
+Organizer notification not really doing anything
+
+
+10/20 on UML
+UML lacking, does contain most of the base classes, missing fragments, adapters, controllers etc 
+
+Missing functions, addAttendance, removeAttendance (exists in the UML but not in the Java)
+
+8/10
+Part 2 Feedback
+CRC cards not updated
+Follows figmas
+
+15/30
+Testing
+
+Expecting around 30 user story tests
+
+Bug fixes: 
+Capacity in Organizer creating event shows two people waiting even though capacity is 1
+
+
+Once logged in dont be able to switch panels, entrant should remain an entrant and organizer should remain an organizer
+
+
+For demo: 
+Have 2 or 3 phones open to show the different flows
+
+
+
+8/10 overall
+
