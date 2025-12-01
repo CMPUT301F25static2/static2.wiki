@@ -10,18 +10,6 @@
 | Notify entrants on status | Entrant, Database |
 
 
-
-## Entrant
-
-| Responsibilities                                                                                           | Collaborators                   |
-|------------------------------------------------------------------------------------------------------------|---------------------------------|
-| Store personal and identification data for each entrants                                                                                           |        AuthSession, Database            |
-| Manage Personal preferences                                                                                           | Notification, Event                   |
-| Update profile information                                                                                           | ProfileViewModel, Database                  |
-| Store notification preference |
-| Validate and update profile information |
-
-
 ## AuthSession
 
 | Responsibilities                                                                                           | Collaborators                   |
@@ -257,6 +245,11 @@
 ### Entrant
 | Responsibilities | Collaborators |
 |-----------------|---------------|
+| Store personal and identification data for each entrants                                                                                           |        FirebaseAuth, Firebase Firestore           |
+| Manage Personal preferences                                                                                           | Notification, Event                   |
+| Update profile information                                                                                           | ProfileViewModel, Database                  |
+| Store notification preference | Self
+
 
 ### Event
 
