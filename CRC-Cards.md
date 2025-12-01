@@ -197,7 +197,14 @@
 |-----------------|---------------|
 | Create, modify, delete event records | |
 | Manage organizer requests to edit/ update event details |
-|
+| Handle data validation for event creation |
+| Communicate updates between database and event views |
+| Provide LiveData for avaialble events |
+| Find events by ID, organizer, or list of IDS |
+| Update events status based on date |
+| Manage event poster uploads to Firebase Storage |
+| Generate and upload QR codes for events |
+| Filter events with open registration |
 
 
 
