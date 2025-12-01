@@ -191,6 +191,15 @@
 | Communicate device details to other system modules as needed | Database, AuthSession |
 
 
+## EventRepository
+
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Create, modify, delete event records | |
+| Manage organizer requests to edit/ update event details |
+|
+
+
 
 
 
