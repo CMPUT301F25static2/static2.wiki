@@ -1,14 +1,7 @@
-
-
-## WaitingList
-
+## Firebase FireStore
 | Responsibilities | Collaborators |
 |------------------|----------------|
-| Holds list of interested entrants for an event | Event, Entrant |
-| Tracks cancelled entrants | Database |
-| Sends logs to database | Database |
-| Notify entrants on status | Entrant, Database |
-
+| Database for the app that manages data | EntrantRepository, EventRepository, RegistrationRepository, EventListLiveData, EventLivedata |
 
 ## AuthSession (FirebaseAuth)
 
@@ -32,7 +25,6 @@
 ---
 
 ## QRCodeGenerator
-
 | Responsibilities | Collaborators |
 |------------------|----------------|
 | Generate unique QR codes for events | Event, Organizer |
