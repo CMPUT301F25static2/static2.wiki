@@ -5,7 +5,9 @@
 | Store and manage event details such as name, date, time , and location                                                                                           |        EventController, Database            |
 | Register new entrants for an event and record their registration date                                                                                           | WaitingList                   |
 | Communicate entrants registration data to the database for storage and retrieval                                                                                           | EventController Database                   |
-| Track attendee counts | Organizer
+| Track attendee counts | Organizer |
+| Store poster and QR code URLs | EventAdapter |
+| Check if registration is open |
 
 ## WaitingList
 
