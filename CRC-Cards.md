@@ -292,9 +292,18 @@
 | Displays Notification Log to admins | Admin, NotificationModel |
 
 
+### Organizer
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Add events to organizer's created event's list | Event |
+| Remove events from organizer's created event's list  | Event |
+| Add events to joined events list | Event |
+| Remove events from joined events list | Event |
+| Check if organizer is the creator of a specific event | Event |
+| Create a new event | Event | 
+| Get counts of both created and joined events | Event
 
-
-
-
-
-
+### Registration 
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Holds info of a registration for an event by an entrant | EntrantRegistrationStatus |
