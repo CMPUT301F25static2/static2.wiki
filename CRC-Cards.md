@@ -243,6 +243,8 @@
 |-----------------|---------------|
 
 
+
+### Main Activities
 ## EntrantMainActivity
 
 | Responsibilities | Collaborators |
