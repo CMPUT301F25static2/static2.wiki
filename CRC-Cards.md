@@ -286,6 +286,14 @@
 | Used by admin to view and manage all uploaded images | Admin |
 
 
+### NotificationLog
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Displays Notification Log to admins | Admin, NotificationModel |
+
+
+
+
 
 
 
