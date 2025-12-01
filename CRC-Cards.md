@@ -26,7 +26,9 @@
 |------------------------------------------------------------------------------------------------------------|---------------------------------|
 | Store personal and identification data for each entrants                                                                                           |        AuthSession, Database            |
 | Manage Personal preferences                                                                                           | Notification, Event                   |
-| Update profile information                                                                                           | ProfileView, Database                  |
+| Update profile information                                                                                           | ProfileViewModel, Database                  |
+| Store notification preference |
+| Validate and update profile information |
 
 
 ## AuthSession
@@ -71,7 +73,7 @@
 
 ---
 
-## ProfileView
+## ProfileFragment
 
 | Responsibilities | Collaborators |
 |------------------|----------------|
@@ -82,7 +84,7 @@
 
 ---
 
-## ProfileController
+## ProfileViewModel
 
 | Responsibilities | Collaborators |
 |------------------|----------------|
