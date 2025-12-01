@@ -7,7 +7,7 @@
 | Communicate entrants registration data to the database for storage and retrieval                                                                                           | EventController Database                   |
 | Track attendee counts | Organizer |
 | Store poster and QR code URLs | EventAdapter |
-| Check if registration is open |
+| Manage Event Status | EvenStatus, EventController |
 
 ## WaitingList
 
