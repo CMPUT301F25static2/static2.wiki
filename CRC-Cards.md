@@ -182,7 +182,6 @@
 | Communicate device details to other system modules as needed | Database, AuthSession |
 
 ## REPOSITORIES
-|---------------------------------|
 
 ### EventRepository
 
@@ -238,7 +237,7 @@
 
 
 ## MAIN ACTIVITIES
-|---------------------------------|
+
 
 ### EntrantMainActivity
 
@@ -258,7 +257,7 @@
 
 
 ## MODEL
-|---------------------------------|
+
 
 ### Admin
 | Responsibilities | Collaborators |
