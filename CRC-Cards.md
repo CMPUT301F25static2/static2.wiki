@@ -46,20 +46,20 @@
 
 | Responsibilities | Collaborators |
 |------------------|----------------|
-| Create and manage events (details, capacity, schedule) | EventController, Database |
-| Oversee waiting lists to ensure fair and efficient admission | WaitingList, WaitingListController |
-| Send notifications or updates to participants | NotificationManager, Entrant |
-| Coordinate with event and notification managers to ensure smooth operations | EventManager, NotificationManager |
+| Create and manage events (details, capacity, schedule) | EventRepository, Firebase Firestore |
+| Oversee waiting lists to ensure fair and efficient admission | RegistrationRepository |
+| Send notifications or updates to participants | NotificationFragment, EntrantRepository |
 
 
 ## Admin
 
 | Responsibilities | Collaborators |
 |------------------|----------------|
-| Manage and monitor system-wide operations | Database, ProfileController |
-| Delete outdated or inappropriate profiles and events | ProfileView, EventController |
-| Oversee database integrity and enforce system policies | DatabaseManager, Database |
-| Support controllers in maintaining data consistency | ProfileController, EventController |
+| Manage and monitor system-wide operations | Firebase Firestore,  ProfileViewModel |
+| Delete outdated or inappropriate profiles and events | ProfileViewModel, EventRepository |
+| Oversee database integrity and enforce system policies | UserManager, Firebase Firestore |
+
+
 
 ## Device
 
@@ -103,25 +103,26 @@
 | Handles logic for accepting invitation |
 
 
-### NotificationRepository
-| Responsibilities | Collaborators |
-|-----------------|---------------|
-
-
 ### EntrantRepository
 
 | Responsibilities | Collaborators |
 |-----------------|---------------|
+| Handles the logic of maintaining entrant data in the database | Firebase Firestore |
+| Stores entrant information in the database | EntrantRepository, Firebase Firestore | 
+| Updates entrant information | EntrantRepository, Firebase Firestore |
+
 
 ### EventListLiveData
 
 | Responsibilities | Collaborators |
 |-----------------|---------------|
+| Live list of the events coming from database | Firebase Firestore |
 
 ### EventListData
 
 | Responsibilities | Collaborators |
 |-----------------|---------------|
+| LiveData class of a single event coming from database | Firebase Firestore |
 
 
 
@@ -132,17 +133,23 @@
 
 | Responsibilities | Collaborators |
 |-----------------|---------------|
+| Handles navigation to the event details page if app opened via QR code | QRCodeScanner|
+| Handles logic for activity being re-initialized after shut down |
+
 
 
 ### OrganizerMainActivity
 
 | Responsibilities | Collaborators |
 |-----------------|---------------|
+| Loads default fragment | Self |
 
 ### AdminMainActivity
 
 | Responsibilities | Collaborators |
 |-----------------|---------------|
+| Loads default fragment | Self |
+| Handles navigation between different screen logic | Self |
 
 
 ## MODEL
@@ -151,6 +158,7 @@
 ### Admin
 | Responsibilities | Collaborators |
 |-----------------|---------------|
+| Extends user with supporting information | Self |
 
 ### Entrant
 | Responsibilities | Collaborators |
