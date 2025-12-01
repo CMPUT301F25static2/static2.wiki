@@ -283,7 +283,7 @@
 ### ImageItem
 | Responsibilities | Collaborators |
 |-----------------|---------------|
-| Represents an image in a system |
+| Represents an image in a system | Admin |
 | Used by admin to view and manage all uploaded images | Admin |
 
 
