@@ -19,84 +19,6 @@
 | Manage sign-in, sign-out, and session expiration processes                                                                                          | Database                  |
 
 
-## WaitingListController
-
-| Responsibilities | Collaborators |
-|------------------|----------------|
-| Coordinate logic for adding or removing Entrants from waiting lists | WaitingList, Database |
-| Select Entrants from the list when event spots become available | WaitingList, Database |
-| Ensure database consistency after updates or list changes | Entrant, Database |
-| Interface between waiting list data and Entrant-facing components | WaitingList, Entrant |
-
----
-
-## EventController
-
-| Responsibilities | Collaborators |
-|------------------|----------------|
-| Create, modify, and delete event records | Event, Organizer, Database |
-| Manage organizer requests to edit or update event details | Organizer, Event |
-| Handle data validation for event creation | Event |
-| Communicate updates between database and event-related views | Database, EventListView |
-
----
-
-## EventListView
-
-| Responsibilities | Collaborators |
-|------------------|----------------|
-| Display all active and upcoming events to Entrants | Database |
-| Allow Entrants to search, sort, and filter events | Database |
-| Retrieve and format event data for display | EventController, Database |
-| Handle Entrant interactions for event viewing | Entrant |
-
----
-
----
-
-## ProfileViewModel
-
-| Responsibilities | Collaborators |
-|------------------|----------------|
-| Update entrant profile information upon request | Database, ProfileView, Entrant |
-| Manage profile deletion or deactivation | Database, ProfileView |
-| Synchronize profile data between view and database | Database, Entrant |
-| Validate profile input and handle exceptions | Database |
-
----
-
-## Notification
-
-| Responsibilities | Collaborators |
-|------------------|----------------|
-| Inform entrants about waiting list or lottery status | WaitingListController, WaitingList |
-| Provide updates related to event registration or cancellations | Event, WaitingList |
-| Deliver timely notifications to Entrants | NotificationManager |
-| Manage message formatting and delivery | Database, NotificationManager |
-
----
-
-## NotificationManager
-
-| Responsibilities | Collaborators |
-|------------------|----------------|
-| Generate and send notifications to entrants | Entrant, Notification |
-| Update notification status (read/unread) | Notification, Database |
-| Retrieve and track notifications for display or auditing | NotificationView, Database |
-| Manage lottery results and inform Entrants | Entrant, Notification |
-
----
-
-## NotificationView
-
-| Responsibilities | Collaborators |
-|------------------|----------------|
-| Display notification messages and lottery results | NotificationManager, Entrant |
-| Provide Entrant-friendly layout for notifications | NotificationManager |
-| Allow Entrants to view current and past notifications | NotificationManager |
-| Refresh display upon updates | NotificationManager |
-
----
 
 ## QRCodeScanner
 
@@ -129,18 +51,6 @@
 | Send notifications or updates to participants | NotificationManager, Entrant |
 | Coordinate with event and notification managers to ensure smooth operations | EventManager, NotificationManager |
 
----
-
-## DatabaseManager
-
-| Responsibilities | Collaborators |
-|------------------|----------------|
-| Handle all database read, write, and update operations | Firebase |
-| Manage data consistency and synchronization across system modules | EventController, ProfileController |
-| Provide secure access for other controllers | AuthSession, Admin |
-| Handle errors and data recovery for database operations | Firebase, Admin |
-
----
 
 ## Admin
 
@@ -190,7 +100,7 @@
 | Find registrations by entrant or event ID | 
 | Get registrations filtered by status | 
 | Watch registration count | 
-| Handles logic for accepting inviation |
+| Handles logic for accepting invitation |
 
 
 ### NotificationRepository
