@@ -478,7 +478,7 @@
 ### CSVExportUtil
 | Responsibilities | Collaborators |
 |-----------------|---------------|
-
+|Export confirmed entrants of an event to CSV (name, email, phone, user ID)| RegistrationRepository, EntrantRepository|
 
 
 ### UserManager
