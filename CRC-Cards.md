@@ -328,6 +328,16 @@
 | Responsibilities | Collaborators |
 |-----------------|---------------|
 | Controls app notifications , including sending notifications and displaying | MyFirebaseMessagingService, EventDetailsFragment, EntrantsFragment, OrganizerEventDrawFragment |
+| Displays notifications for entrants | EntrantMainActivity, NotificationsFragment |
+
+
+### NotificationModel
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Handles saving, updating and linking notifications to events and recipients | NotificationLog, AdminLogFragment |
+|
+
+
 
 
 
