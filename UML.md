@@ -1,3 +1,4 @@
 # UML diagram
 
-<img width="1200"  alt="CMPUT301_ Project Class UML drawio" src="https://github.com/user-attachments/assets/a1c4259e-0a6f-4adc-93f8-f7bb08831bb7" />
+
+![CMPUT301_ Project Class UML drawio](https://github.com/user-attachments/assets/0a1679b5-806c-4b33-973c-f37df5358094)
