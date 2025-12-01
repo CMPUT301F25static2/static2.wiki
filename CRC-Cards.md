@@ -222,8 +222,42 @@
 | Handles logic for accepting inviation |
 
 
+## NotificationRepository
+| Responsibilities | Collaborators |
+|-----------------|---------------|
 
 
+## EntrantRepository
+
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+
+## EventListLiveData
+
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+
+## EventListData
+
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+
+
+## EntrantMainActivity
+
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+
+
+## OrganizerMainActivity
+
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+
+## AdminMainActivity
+
+| Responsibilities | Collaborators |
+|-----------------|---------------|
 
 
 
