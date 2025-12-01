@@ -473,31 +473,129 @@
 ### EntrantAdapter
 | Responsibilities | Collaborators |
 |-----------------|---------------|
-| Listens for changes in status | EntrantsFragment |
+| Listens for changes in status | EntrantsFragment, Organizer  |
 
 
 ### OrganizerEventAdapter
 | Responsibilities | Collaborators |
 |-----------------|---------------|
-| Contains the interface for button clicks | RegistrationRepository, Event, OrganizerHomeFragment |
+| Contains the interface for button clicks | RegistrationRepository, Event, OrganizerHomeFragment, Organizer  |
 
 ## fragment
 
 ### DialogCustomContent
 | Responsibilities | Collaborators |
 |-----------------|---------------|
-| Fragment to edit title, description, location | OrganizerEventInfoFragment |
+| Fragment to edit title, description, location | OrganizerEventInfoFragment, Organizer  |
 
 ### DialogUpdateStatus
 | Responsibilities | Collaborators |
 |-----------------|---------------|
-| Fragment to update event status | OrganizerEventInfoFragment |
+| Fragment to update event status | OrganizerEventInfoFragment, Organizer  |
 
 
 ### EntrantsFragment
 | Responsibilities | Collaborators |
+|-----------------|---------------| 
+| Displays entrants by registration status | EntrantRepository, RegistrationRepository, Organizer |
+| Handles logic for filering lists of confirmed, waiting, selected, and cancelled| EntrantRepository, RegistrationRepository, Organizer  |
+
+### ImageViewerFragment
+| Responsibilities | Collaborators |
 |-----------------|---------------|
-|
+| Handles logic for viewing an image poster | OrganizerEventShowcaseFragment, Organizer 
+
+### OrganizerEventCreateFragment
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Fragment for creating new events | EventRepository, Organizer  |
+| Handles the logic for creating an event with details etc. | EventRepository, Organizer  |
+
+### OrganizerEventDrawFragment
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Fragment for lottery draws | EventRepository, RegistrationRepository, NotificationController, Organizer  | 
+| Handles the logic of drawing a random entrant| EventRepository, RegistrationRepository, Organizer  |
+| Handles proper inputting of information etc| EventRepositroy, RegistrationRepository, Organizer  |
+
+### OrganizerEventInfoFragment 
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Allow for displaying and editing of event details | EventRepository, Organizer  |
+| Create new event with specific id | Self, Organizer  |
+| Load event data from repository | EventRepository |
+| Setup view based on event data | Self |
+
+### OrganizerEventQrcodeFragment 
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Fragment for displaying event QR code and event details | EventRepository, Organizer  |
+| Handle logic for getting and setting the QR code url | EventRepository, Organizer  | 
+
+### ImageSelectionDialog
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Dialog fragment for selecting a new poster for the event | EventRepository, Organizer  |
+| Handle logic of getting an image and setting the image as poster | EventRepository, Organizer  |
+
+### OrganizerEventShowcaseFragment
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Showcase event details and statistics to organizers | EventRepository, Organizer |
+
+
+### OrganizerHomeFragment 
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Fragment to display organizer events on home screen | OrganizerEventAdapter, EventRepository |
+| Handles logic of creating and destroying different views | Self |
+
+
+#PROFILE
+
+### ProfileFragment
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Handles logic of updating profile information | ProfileViewModel, FragmentProfileBinding |
+| Observe the different profile fields and update when save button clicked | ProfileViewModel |
+
+### ProfileSetupActivity 
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Handle logic for setup profile for first time user | Self |
+| Saves information to database | Firebase | 
+| Fetch FCM token and save to profile | Firebase |
+| Navigate to proper homescreen based on user type | EntrantMainActivity, OrganizerMainActivity, AdminMainActivity |
+| Ask permission to send notification and handle answer logic | Self |
+
+### ProfileViewModel
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| ViewModel for profile screen | Firebase |
+| Load user profile from database | Firebase  |
+| Save user profile changes into database | Firebase |
+
+#UTILS
+
+### CSVExportUtil
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+
+
+
+### UserManager
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Handle anonymous log in, no need for password/username | FirebaseAuth |
+
+
+## MainActivity
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Handles navigation logic to proper User type screens | EntrantMainActivity, OrganizerMainActivity, AdminMainActivity |
+| Saves user type so no re log in required | FirebaseAuth |
+
+
 
 
 
