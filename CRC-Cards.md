@@ -68,31 +68,30 @@
 
 | Responsibilities | Collaborators |
 |-----------------|---------------|
-| Create, modify, delete event records | |
-| Manage organizer requests to edit/ update event details |
-| Handle data validation for event creation |
-| Communicate updates between database and event views |
-| Provide LiveData for avaialble events |
-| Find events by ID, organizer, or list of IDS |
-| Update events status based on date |
-| Manage event poster uploads to Firebase Storage |
-| Generate and upload QR codes for events |
-| Filter events with open registration |
+| Create, modify, delete event records | Organizer, Admin  |
+| Manage organizer requests to edit/ update event details | Organizer, Admin |
+| Handle data validation for event creation | Self |
+| Communicate updates between database and event views | Firebase Firestore, EventLiveData |
+| Find events by ID, organizer, or list of IDS | Admin |
+| Update events status based on date | Organizer
+| Manage event poster uploads to Firebase Storage | Organizer |
+| Generate and upload QR codes for events | Organizer | 
+| Filter events with open registration | Entrant |
 
 ### RegistrationRepository
 
 | Responsibilities | Collaborators |
 |-----------------|---------------|
-| Handles logic for adding/removing entrants from waiting list |
-| Select entrants from list when event spots open up | 
-| Ensure database remains updated after changes |
-| Interface for waiting list data and entrant components |
-| Register user for events | 
-| Unregister user for events | 
-| Find registrations by entrant or event ID | 
-| Get registrations filtered by status | 
-| Watch registration count | 
-| Handles logic for accepting invitation |
+| Handles logic for adding/removing entrants from waiting list | Organizer |
+| Select entrants from list when event spots open up | Organizer |
+| Ensure database remains updated after changes | EventListLiveData, EventLiveData |
+| Interface for waiting list data and entrant components | EntrantRepository, EventListLiveData |
+| Register user for events | Entrant |
+| Unregister user for events | Entrant |
+| Find registrations by entrant or event ID | Organizer, Admin|
+| Get registrations filtered by status | EventLiveData |
+| Watch registration count | EventLiveData, Entrant|
+| Handles logic for accepting invitation | Entrant | 
 
 
 ### EntrantRepository
