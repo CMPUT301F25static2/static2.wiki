@@ -190,8 +190,9 @@
 | Verify device identity for user authentication | AuthSession, Entrant |
 | Communicate device details to other system modules as needed | Database, AuthSession |
 
+## REPOSITORIES
 
-## EventRepository
+### EventRepository
 
 | Responsibilities | Collaborators |
 |-----------------|---------------|
@@ -206,7 +207,7 @@
 | Generate and upload QR codes for events |
 | Filter events with open registration |
 
-## RegistrationRepository
+### RegistrationRepository
 
 | Responsibilities | Collaborators |
 |-----------------|---------------|
@@ -222,29 +223,29 @@
 | Handles logic for accepting inviation |
 
 
-## NotificationRepository
+### NotificationRepository
 | Responsibilities | Collaborators |
 |-----------------|---------------|
 
 
-## EntrantRepository
+### EntrantRepository
 
 | Responsibilities | Collaborators |
 |-----------------|---------------|
 
-## EventListLiveData
+### EventListLiveData
 
 | Responsibilities | Collaborators |
 |-----------------|---------------|
 
-## EventListData
+### EventListData
 
 | Responsibilities | Collaborators |
 |-----------------|---------------|
 
 
 
-## Main Activities
+## MAIN ACTIVITIES
 
 ### EntrantMainActivity
 
