@@ -315,7 +315,7 @@
 | Get userId, name, email, phone | Organizer, ProfileSetupActivity |
 
 
-## Notification
+# Notification
 
 ### MyFirebaseMessagingService 
 | Responsibilities | Collaborators |
@@ -336,7 +336,7 @@
 |-----------------|---------------|
 | Handles saving, updating and linking notifications to events and recipients | NotificationLog, NotificationsListAdapter, NotificationsFragment, AdminLogFragment |
 
-## ADMIN
+# ADMIN
 
 ### AdminEventFragment
 | Responsibilities | Collaborators |
@@ -435,6 +435,67 @@
 | Responsibilities | Collaborators |
 |-----------------|---------------|
 | View model for the HomeFragment that manages event lists | EventRepository, RegistrationRepository|
+
+
+
+
+# NOTIFICATIONS
+
+
+### NotificationsFragment
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Handles logic for displaying the information | AdminMainActivity, OrganizerMainActivity |
+
+### NotificationsListAdapter
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Adapter for the Fragment | NotificationsFragment |
+
+
+### NotificationsViewModel
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| ViewModel that manages and observes notification data for current user| User |
+| Gets data on current user from database | Firebase |
+
+
+### NotificationTemplate
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Provide template for notification titles and messages | EventDetailsFragment, OrganizerEventDrawFragment| 
+
+
+# ORGANIZER
+
+## adapter
+
+### EntrantAdapter
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Listens for changes in status | EntrantsFragment |
+
+
+### OrganizerEventAdapter
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Contains the interface for button clicks | RegistrationRepository, Event, OrganizerHomeFragment |
+
+## fragment
+
+### DialogCustomContent
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Fragment to edit title, description, location | OrganizerEventInfoFragment |
+
+### DialogUpdateStatus
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Fragment to update event status | OrganizerEventInfoFragment |
+
+
+
+
 
 
 
