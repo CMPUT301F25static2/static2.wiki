@@ -494,6 +494,13 @@
 | Fragment to update event status | OrganizerEventInfoFragment |
 
 
+### EntrantsFragment
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+|
+
+
+
 
 
 
