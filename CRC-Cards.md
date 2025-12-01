@@ -10,7 +10,7 @@
 | Notify entrants on status | Entrant, Database |
 
 
-## AuthSession
+## AuthSession (FirebaseAuth)
 
 | Responsibilities                                                                                           | Collaborators                   |
 |------------------------------------------------------------------------------------------------------------|---------------------------------|
