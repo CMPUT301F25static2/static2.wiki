@@ -64,15 +64,6 @@
 
 ---
 
-## ProfileFragment
-
-| Responsibilities | Collaborators |
-|------------------|----------------|
-| Display entrant profile details (name, email, participation history) | ProfileController, Entrant |
-| Provide interface for reviewing and verifying stored information | ProfileController, Entrant |
-| Show updated information from the controller | ProfileController, Database |
-| Support profile editing or deletion requests | ProfileController |
-
 ---
 
 ## ProfileViewModel
@@ -558,6 +549,10 @@
 |-----------------|---------------|
 | Handles logic of updating profile information | ProfileViewModel, FragmentProfileBinding |
 | Observe the different profile fields and update when save button clicked | ProfileViewModel |
+| Display entrant profile details (name, email, participation history) | Self, EntrantRepository |
+| Provide interface for reviewing and verifying stored information | ProfileViewmodel, EntrantRepository |
+| Show updated information from the controller | ProfileViewModel, Database |
+| Support profile editing or deletion requests | ProfileViewModel |
 
 ### ProfileSetupActivity 
 | Responsibilities | Collaborators |
@@ -574,6 +569,7 @@
 | ViewModel for profile screen | Firebase |
 | Load user profile from database | Firebase  |
 | Save user profile changes into database | Firebase |
+| Delete user profiles from database | Firebase
 
 #UTILS
 
