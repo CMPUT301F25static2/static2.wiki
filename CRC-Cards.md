@@ -206,6 +206,22 @@
 | Generate and upload QR codes for events |
 | Filter events with open registration |
 
+## RegistrationRepository
+
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Handles logic for adding/removing entrants from waiting list |
+| Select entrants from list when event spots open up | 
+| Ensure database remains updated after changes |
+| Interface for waiting list data and entrant components |
+| Register user for events | 
+| Unregister user for events | 
+| Find registrations by entrant or event ID | 
+| Get registrations filtered by status | 
+| Watch registration count | 
+| Handles logic for accepting inviation |
+
+
 
 
 
