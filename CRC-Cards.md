@@ -307,3 +307,33 @@
 | Responsibilities | Collaborators |
 |-----------------|---------------|
 | Holds info of a registration for an event by an entrant | EntrantRegistrationStatus |
+
+### User 
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Get user type | Organizer, ProfileSetupActivity |
+| Get userId, name, email, phone | Organizer, ProfileSetupActivity |
+
+
+## Notification
+
+### MyFirebaseMessagingService 
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Handles incoming Firebase Cloud Messaging and token updates | FireBaseMessagingService |
+| Extracts message data and shows notification | NotificationController |
+| Updates the user's token in Firebase | ProfileSetupActivity |
+
+### NotificationController
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Controls app notifications , including sending notifications and displaying | MyFirebaseMessagingService, EventDetailsFragment, EntrantsFragment, OrganizerEventDrawFragment |
+
+
+
+
+
+
+
+
+
