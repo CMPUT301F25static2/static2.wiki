@@ -2,6 +2,8 @@
 # StoryBoard sequence
 <img width="800" alt="Organzier drawio" src="https://github.com/user-attachments/assets/933bd37a-fefe-47bc-a85c-7a84804f8d60" />
 
+# Mockup of Organizer Screens and action flow
+![Organizer (2)](https://github.com/user-attachments/assets/5ab26286-2d6f-482e-8f96-373e9dd9c72a)
 
 
 ***
