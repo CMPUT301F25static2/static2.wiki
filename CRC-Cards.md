@@ -334,8 +334,110 @@
 ### NotificationModel
 | Responsibilities | Collaborators |
 |-----------------|---------------|
-| Handles saving, updating and linking notifications to events and recipients | NotificationLog, AdminLogFragment |
+| Handles saving, updating and linking notifications to events and recipients | NotificationLog, NotificationsListAdapter, NotificationsFragment, AdminLogFragment |
+
+## ADMIN
+
+### AdminEventFragment
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Serve as an events screen for the admin | Event, EventAdapter, Firebase |
+
+### AdminHomeFragment
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Home screen for admin | AdminMainActivity |
+| Handle item clicking logic | Events, Users, Images, Logs
+
+### AdminHomeViewModel 
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+
+### AdminImagesAdapter
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Allows for the viewing and the deleting of images | AdminImagesFragment |
+
+
+### AdminImagesFragment
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Fragment for admins to view and delete images | AdminHomeFragment
+
+### AdminImageViewModel
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| View model for admin image screens | AdminImagesFragment
+| Manages fetching and deleting images from Firebase | Firebase | 
+
+### AdminLogFragment
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Fragment for admins to view all notification logs | AdminHomeFragment |
 |
+
+### AdminLogViewModel 
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| ViewModel for admin notification logs screen | AdminLogFragment |
+
+### NotificationLogsAdapter
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Adapter for displaying logs | AdminLogFragment |
+
+### AdminUsersFragment 
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Serves as user screen for the admin | AdminHomeFragment |
+| Sets up list of users | Firebase |
+
+### AdminUserViewModel
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Search screen for admins | 
+
+### UserAdapter
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Adapter for user screens for admin | AdminEventFragment, AdminUsersFragment |
+
+## ENTRANT
+
+
+### EventAdapter
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Adapter class for displaying a list of events | AdminEventFragment, HomeFragment|
+| Construct an EventAdapter with a specified event list | AdminEventFragment, HomeFragment |
+| Update with new events and notifies observers of any changes | HomeFragment |
+| Creates a new ViewHolder based on event item layout | RecyclerView |
+| Sets the event details, including title, waitlist count, status, dates and times | ViewHolder, RegistrationRepository, Event |
+| Return the text of the number of entrants | Event |
+| Return formatted date range for the event | Event |
+| Return formatted session start time | Event | 
+| Provide interface for listening for event clicks | AdminEventFragment, HomeFragment |
+
+### EventDetailsFragment
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Subclass for entrants to view event details | EntrantRepository |
+
+
+### HomeFragment
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Displays home screen for entrants | EventAdapter |
+| Sets up the RecyclerView with UI elements | EventAdapter, HomeViewModel |
+
+
+### HomeViewModel
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| View model for the HomeFragment that manages event lists | EventRepository, RegistrationRepository|
+
+
+
 
 
 
