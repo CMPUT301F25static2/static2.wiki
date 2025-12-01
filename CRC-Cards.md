@@ -1,13 +1,4 @@
-## Event
 
-| Responsibilities                                                                                           | Collaborators                   |
-|------------------------------------------------------------------------------------------------------------|---------------------------------|
-| Store and manage event details such as name, date, time , and location                                                                                           |        EventController, Database            |
-| Register new entrants for an event and record their registration date                                                                                           | WaitingList                   |
-| Communicate entrants registration data to the database for storage and retrieval                                                                                           | EventController Database                   |
-| Track attendee counts | Organizer |
-| Store poster and QR code URLs | EventAdapter |
-| Manage Event Status | EvenStatus, EventController |
 
 ## WaitingList
 
@@ -191,6 +182,7 @@
 | Communicate device details to other system modules as needed | Database, AuthSession |
 
 ## REPOSITORIES
+|---------------------------------|
 
 ### EventRepository
 
@@ -246,6 +238,7 @@
 
 
 ## MAIN ACTIVITIES
+|---------------------------------|
 
 ### EntrantMainActivity
 
@@ -262,6 +255,37 @@
 
 | Responsibilities | Collaborators |
 |-----------------|---------------|
+
+
+## MODEL
+|---------------------------------|
+
+### Admin
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+
+### Entrant
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+
+### Event
+
+| Responsibilities                                                                                           | Collaborators                   |
+|------------------------------------------------------------------------------------------------------------|---------------------------------|
+| Store and manage event details such as name, date, time , and location                                                                                           |        EventController, Database            |
+| Register new entrants for an event and record their registration date                                                                                           | WaitingList                   |
+| Communicate entrants registration data to the database for storage and retrieval                                                                                           | EventController Database                   |
+| Track attendee counts | Organizer |
+| Store poster and QR code URLs | EventAdapter |
+| Manage Event Status | EvenStatus, EventController |
+
+
+### ImageItem
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Represents an image in a system |
+| Used by admin to view and manage all uploaded images | Admin |
+
 
 
 
