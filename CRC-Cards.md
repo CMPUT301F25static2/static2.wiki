@@ -7,9 +7,9 @@
 
 | Responsibilities                                                                                           | Collaborators                   |
 |------------------------------------------------------------------------------------------------------------|---------------------------------|
-| Handle entrant authentication and maintain secure session information                                                                                           |        Database            |
-| Validate login credentials and verify entrant identity                                                                                           | Database                   |
-| Manage sign-in, sign-out, and session expiration processes                                                                                          | Database                  |
+| Handle entrant authentication and maintain secure session information                                                                                           |        Firebase Firestore           |
+| Validate login credentials and verify entrant identity                                                                                           | Firebase Firestore                   |
+| Manage sign-in, sign-out, and session expiration processes                                                                                          | Firebase Firestore               |
 
 
 
@@ -17,20 +17,20 @@
 
 | Responsibilities | Collaborators |
 |------------------|----------------|
-| Scan QR codes for event identification or check-in | EventView, Database |
-| Retrieve event or entrant data from scanned code | Database, Entrant |
-| Capture device information for verification | Device, Database |
-| Communicate scan results to event controller | EventController, EventView |
+| Scan QR codes for event identification | EventRepository, Firebase Firestore  |
+| Retrieve event or entrant data from scanned code | Firebase Firestore  EntrantRepository |
+| Capture device information for verification | Device, Firebase Firestore |
+| Communicate scan results to entrant| EntrantMainActivity|
 
 ---
 
 ## QRCodeGenerator
 | Responsibilities | Collaborators |
 |------------------|----------------|
-| Generate unique QR codes for events | Event, Organizer |
-| Encode event-specific data securely | Event |
-| Provide QR codes for event access and check-in | EventController, Organizer |
-| Manage code generation and distribution | EventController |
+| Generate unique QR codes for events | EventRepository, Organizer |
+| Encode event-specific data securely | EventLiveData |
+| Provide QR codes for event access and check-in | EventRepository, Organizer |
+| Manage code generation and distribution | EventRepository |
 
 ---
 
