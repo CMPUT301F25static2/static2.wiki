@@ -244,19 +244,20 @@
 
 
 
-### Main Activities
-## EntrantMainActivity
+## Main Activities
+
+### EntrantMainActivity
 
 | Responsibilities | Collaborators |
 |-----------------|---------------|
 
 
-## OrganizerMainActivity
+### OrganizerMainActivity
 
 | Responsibilities | Collaborators |
 |-----------------|---------------|
 
-## AdminMainActivity
+### AdminMainActivity
 
 | Responsibilities | Collaborators |
 |-----------------|---------------|
